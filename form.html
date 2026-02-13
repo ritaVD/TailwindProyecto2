@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario - CodeCraft</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-black text-white min-h-screen flex flex-col">
+
+  <!-- HEADER SIMPLE -->
+  <header class="bg-black border-b border-gray-800 px-6 py-4">
+    <h2 class="text-2xl font-bold">CodeCraft</h2>
+  </header>
+
+  <!-- CONTENIDO -->
+  <main class="flex-grow flex items-center justify-center px-6 py-16">
+    
+    <div class="w-full max-w-2xl bg-neutral-950 rounded-2xl shadow-xl p-8 border border-gray-800">
+      
+      <h1 class="text-3xl font-extrabold mb-4">Inscríbete</h1>
+      <p class="text-gray-300 mb-8">
+        Completa el formulario para comenzar tu aprendizaje.
+      </p>
+
+      <form class="space-y-6">
+
+        <!-- Nombre -->
+        <div>
+          <label class="block text-sm mb-2 text-gray-300">Nombre completo</label>
+          <input type="text"
+                 class="w-full bg-black border border-gray-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:ring-2 focus:ring-gray-600 transition">
+        </div>
+
+        <!-- Email -->
+        <div>
+          <label class="block text-sm mb-2 text-gray-300">Correo electrónico</label>
+          <input type="email"
+                 class="w-full bg-black border border-gray-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:ring-2 focus:ring-gray-600 transition">
+        </div>
+
+        <!-- Nivel -->
+        <div>
+          <label class="block text-sm mb-2 text-gray-300">Nivel de experiencia</label>
+          <select class="w-full bg-black border border-gray-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:ring-2 focus:ring-gray-600 transition">
+            <option>Principiante</option>
+            <option>Intermedio</option>
+            <option>Avanzado</option>
+          </select>
+        </div>
+
+        <!-- Mensaje -->
+        <div>
+          <label class="block text-sm mb-2 text-gray-300">Mensaje</label>
+          <textarea rows="4"
+                    class="w-full bg-black border border-gray-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:ring-2 focus:ring-gray-600 transition"></textarea>
+        </div>
+
+        <!-- Botón -->
+        <div>
+          <button type="submit"
+                  class="w-full bg-white text-black font-semibold py-3 rounded-3xl hover:bg-gray-400 transition">
+            Enviar inscripción
+          </button>
+        </div>
+
+      </form>
+
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="text-gray-400 text-xs text-center py-6 border-t border-gray-800">
+    © 2026 CodeCraft. Todos los derechos reservados.
+  </footer>
+
+</body>
+</html>

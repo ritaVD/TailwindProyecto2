@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeCraft</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="flex flex-col bg-black">
+
+<header class="bg-black text-white border-b border-gray-800 relative">
+  <div class="w-full px-6 py-4 flex items-center justify-between">
+    <h2 class="text-2xl font-bold">CodeCraft</h2>
+
+    <!-- Menú tablet+ -->
+    <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+      <a href="#acerca" class="hover:text-gray-300 transition">Acerca de</a>
+      <a href="#Ingresar el curso"
+         class="bg-white text-black font-semibold px-4 py-2 rounded-xl hover:bg-gray-200 transition">
+        Ingresar al curso
+      </a>
+    </nav>
+
+    <!-- Hamburguesa (solo móvil) -->
+    <label for="nav-toggle"
+           class="md:hidden cursor-pointer p-2 rounded-lg hover:bg-gray-800 transition">
+      <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </label>
+  </div>
+
+  <!-- Toggle (checkbox)  ✅ MOVIDO AQUÍ -->
+  <input id="nav-toggle" type="checkbox" class="peer hidden" />
+
+  <!-- OVERLAY MÓVIL (pantalla completa) -->
+  <div class="hidden peer-checked:flex md:hidden fixed inset-0 bg-black z-50 flex-col">
+    <!-- Barra superior con X -->
+    <div class="px-6 py-4 flex items-center justify-between border-b border-gray-800">
+      
+
+      <!-- X para cerrar -->
+      <label for="nav-toggle" class="cursor-pointer p-2 rounded-lg hover:bg-gray-800 transition">
+        <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </label>
+    </div>
+
+    <!-- Contenido del menú -->
+    <div class="px-6 py-10 flex flex-col gap-6">
+      <a href="#acerca" class="text-white text-lg font-medium hover:text-gray-300 transition">
+        Acerca de
+      </a>
+
+      <a href="./form.html"
+
+         class="inline-flex justify-center bg-white text-black font-semibold px-6 py-3 rounded-xl hover:bg-gray-200 transition">
+        Inscríbete
+      </a>
+    </div>
+  </div>
+</header>
+
+  <!-- CARD CON IMAGEN -->
+  <div class="flex justify-center mt-1 px-6">
+    <div class="relative w-full md:w-4/5 lg:w-3/4 max-w-3xl md:max-w-4xl rounded-2xl overflow-hidden shadow-xl">
+      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475"
+           alt="Imagen programación"
+           class="w-full h-96 object-cover">
+
+      <div class="absolute inset-0 bg-black bg-opacity-60 flex flex-col items-start justify-center px-10">
+        <h1 class="text-white text-3xl font-extrabold mb-4">
+          Domina CSS desde 0
+        </h1>
+
+        <p class="text-white text-lg max-w-xl">
+          Aprende a programar creando proyectos reales y desarrollando habilidades prácticas.
+        </p>
+
+        <button onclick="window.location.href='./form.html'" class= "mt-6 bg-white text-black font-semibold px-6 py-3 rounded-3xl hover:bg-gray-500"> Inscribete ahora</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="justify-center py-16">
+    <h2 class="text-white text-2xl font-bold px-6"> Lo Que Aprenderás</h2>
+    <p class="text-white px-6">Desarrolla habilidades prácticas en CSS, HTML y JavaScript.</p>
+  </div>
+
+  <div class="flex flex-col justify-center">
+    <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div class="bg-neutral-950 rounded-lg shadow-lg p-6">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-white mb-4"
+     fill="currentColor" viewBox="0 0 24 24">
+  <path d="m16.71 16.71 4.7-4.71-4.7-4.71-1.42 1.42 3.3 3.29-3.3 3.29zm-8-1.42L5.41 12l3.3-3.29-1.42-1.42L2.59 12l4.7 4.71zM14 3l-.98-.22-2 9-2 9L10 21l.98.22 2-9 2-9z"></path>
+</svg>
+
+        <h3 class="text-white text-xl font-bold mb-4">Fundamentos del CSS</h3>
+        <p class="text-gray-300">Domina Flexbox, Grid y animaciones para crear diseños impresionantes.</p>
+      </div>
+
+      <div class="bg-neutral-950 rounded-lg shadow-lg p-6">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-white mb-4"
+     fill="currentColor" viewBox="0 0 24 24">
+  <path d="M9 2h2v3H9zM2 9h3v2H2zm18.37 4.93c.38-.15.63-.52.63-.92s-.24-.77-.62-.93l-12-5a.98.98 0 0 0-1.09.22c-.29.29-.37.72-.22 1.09l5 12c.16.37.52.62.92.62.41 0 .77-.25.92-.63l1.44-3.59 4.93 4.93 1.41-1.41-4.93-4.93 3.59-1.44Zm-6.3.7-1.09 2.73-3.12-7.5 7.5 3.12-2.73 1.09c-.25.1-.46.3-.56.56M3.96 2.54l-.71.71-.71.71 1.25 1.25 1.25 1.25.71-.71.71-.71-1.25-1.25z"></path>
+</svg>
+
+        <h3 class="text-white text-xl font-bold mb-4">Tecnicas avanzadas</h3>
+        <p class="text-gray-300">Aprende a crear interfaces interactivas con HTML y JavaScript.</p>
+      </div>
+
+      <div class="bg-neutral-950 rounded-lg shadow-lg p-6">
+        
+        <h3 class="text-white text-xl font-bold mb-4">Aprendizaje basado en proyectos</h3>
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-white mb-4"
+     fill="currentColor" viewBox="0 0 24 24">
+  <path d="m19.94 7.68-.03-.09a.8.8 0 0 0-.2-.29l-5-5c-.09-.09-.19-.15-.29-.2l-.09-.03a.8.8 0 0 0-.26-.05c-.02 0-.04-.01-.06-.01H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2v-12s-.01-.04-.01-.06c0-.09-.02-.17-.05-.26ZM6 20V4h7v4c0 .55.45 1 1 1h4v11z"></path>
+</svg>
+
+        <p class="text-gray-300">Construye proyectos prácticos para aplicar tus conocimientos.</p>
+      </div>
+
+      <div class="bg-neutral-950 rounded-lg shadow-lg p-6">
+        <svg xmlns="http://www.w3.org/2000/svg"
+       class="w-8 h-8 text-white mb-4"
+       fill="currentColor"
+       viewBox="0 0 24 24">
+         <path d="M21.6 11.04a.96.96 0 0 0-.85-.17c-.29.07-.52.11-.74.11-1.65 0-3-1.35-3-2.95 0-.03.02-.13.02-.17a.997.997 0 0 0-1.25-1.01c-.29.08-.53.11-.76.11-1.65 0-3-1.35-3-3.01 0-.22.03-.45.1-.72A.99.99 0 0 0 11.06 2C5.88 2.5 2 6.79 2 11.98 2 17.51 6.49 22 12 22s10-4.5 10-10.02v-.16c-.01-.31-.16-.59-.4-.78M12 20c-4.41 0-8-3.6-8-8.02 0-3.73 2.51-6.88 6.01-7.77.13 2.68 2.36 4.85 5.09 4.76a5.01 5.01 0 0 0 4.84 4.01C19.45 16.93 16.08 20 12 20"></path>
+            <path d="M12.5 10a1.5 1.5 0 1 0 0 3 1.5 1.5 0 1 0 0-3m3-8a1.5 1.5 0 1 0 0 3 1.5 1.5 0 1 0 0-3m-8 9a1.5 1.5 0 1 0 0 3 1.5 1.5 0 1 0 0-3M9 8a1 1 0 1 0 0 2 1 1 0 1 0 0-2m6 6a1 1 0 1 0 0 2 1 1 0 1 0 0-2m6-9a1 1 0 1 0 0 2 1 1 0 1 0 0-2M10.5 15a1.5 1.5 0 1 0 0 3 1.5 1.5 0 1 0 0-3"></path>
+        </svg>
+        <h3 class="text-white text-xl font-bold mb-4">Diseño Responsive</h3>
+        <p class="text-gray-300">Únete a una comunidad de estudiantes y profesionales para compartir conocimientos y crecer juntos.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="text-gray-300 py-8 border-t border-gray-700 mt-16">
+    <div class="max-w-6xl mx-auto px-6 flex text-xs mb-6">
+      <a href="#" class="flex-1 text-center py-2 hover:text-gray-400">Contáctanos</a>
+      <a href="#" class="flex-1 text-center py-2 hover:text-gray-400">Términos y condiciones</a>
+      <a href="#" class="flex-1 text-center py-2 hover:text-gray-400">Política de privacidad</a>
+    </div>
+    <div class="text-center text-xs text-gray-400">
+      @2026 Proyecto Landinf. Todos los derechos reservados.
+    </div>
+  </footer>
+
+</body>
+</html>
